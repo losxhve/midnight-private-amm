@@ -1,0 +1,26 @@
+{
+  "name": "private-amm-midnight",
+  "version": "1.0.0",
+  "description": "Bounty #237: Building a Private Automated Market Maker on Midnight Blockchain",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'Compiling Compact contract...' && compactc contracts/private-amm.compact -o build/",
+    "test": "echo 'Running tests...' && compact-test contracts/private-amm.compact",
+    "deploy": "echo 'Deploying AMM contract...' && midnight-deploy build/private-amm.wasm"
+  },
+  "keywords": [
+    "midnight",
+    "blockchain",
+    "amm",
+    "defi",
+    "privacy",
+    "shielded-tokens",
+    "compact"
+  ],
+  "author": "Midnight DeFi Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@midnight-community/compactc": "^0.4.0",
+    "@midnight-community/compact-test": "^0.3.0"
+  }
+}
